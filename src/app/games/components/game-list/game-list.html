@@ -1,0 +1,111 @@
+<section class="page">
+    <header class="page-header">
+      <h1>Games</h1>
+      <p class="muted">Current player count on Steam</p>
+    </header>
+  
+   
+    <div class="stats">
+      <div class="stat"><span class="label">Total players</span><span class="value">0</span></div>
+      <div class="stat"><span class="label">Average per game</span><span class="value">0</span></div>
+      <div class="stat"><span class="label">Most played</span><span class="value">–</span></div>
+      
+    </div>
+  
+    
+    <div class="filters">
+      <mat-form-field appearance="outline">
+        <mat-label>Search games</mat-label>
+        <input matInput />
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Category</mat-label>
+        <mat-select>
+          <mat-option value="all">All</mat-option>
+        </mat-select>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Sort by</mat-label>
+        <mat-select>
+          <mat-option value="players">Player count</mat-option>
+          <mat-option value="name">Name</mat-option>
+        </mat-select>
+      </mat-form-field>
+    </div>
+  
+   
+    <div class="grid">
+        <mat-card class="card">
+            <a class="card-link" routerLink="/game/730">
+              <div class="banner"></div>
+              <mat-card-content>
+                <h3>Game title</h3>
+                <span class="muted">Category</span>
+                <p class="count">000 000</p>
+                <p class="muted">players online now</p>
+                <div class="bar"><div class="fill"></div></div>
+
+              </mat-card-content>
+            </a>
+            <button mat-icon-button type="button" class="fav-btn" aria-label="Add to favorites">
+              <mat-icon>favorite_border</mat-icon>
+            </button>
+          </mat-card>
+
+          <mat-card class="card">
+            <a class="card-link" routerLink="/game/730">
+              <div class="banner"></div>
+              <mat-card-content>
+                <h3>Game title</h3>
+                <span class="muted">Category</span>
+                <p class="count">000 000</p>
+                <p class="muted">players online now</p>
+                <div class="bar"><div class="fill"></div></div>
+
+              </mat-card-content>
+            </a>
+            <button mat-icon-button type="button" class="fav-btn" aria-label="Add to favorites">
+              <mat-icon>favorite_border</mat-icon>
+            </button>
+          </mat-card>
+
+          <mat-card class="card">
+            <a class="card-link" routerLink="/game/730">
+              <div class="banner"></div>
+              <mat-card-content>
+                <h3>Game title</h3>
+                <span class="muted">Category</span>
+                <p class="count">000 000</p>
+                <p class="muted">players online now</p>
+                <div class="bar"><div class="fill"></div></div>
+
+              </mat-card-content>
+            </a>
+            <button mat-icon-button type="button" class="fav-btn" aria-label="Add to favorites">
+              <mat-icon>favorite_border</mat-icon>
+            </button>
+          </mat-card>
+
+          <mat-card class="card">
+            <a class="card-link" routerLink="/game/730">
+              <div class="banner"></div>
+              <mat-card-content>
+                <h3>Game title</h3>
+                <span class="muted">Category</span>
+                <p class="count">000 000</p>
+                <p class="muted">players online now</p>
+                <div class="bar"><div class="fill"></div></div>
+
+              </mat-card-content>
+            </a>
+            <button mat-icon-button type="button" class="fav-btn" aria-label="Add to favorites">
+              <mat-icon>favorite_border</mat-icon>
+            </button>
+          </mat-card>
+  
+      
+    </div>
+  
+    
+    <mat-paginator [length]="0" [pageSize]="6" [pageSizeOptions]="[6, 12, 24]" />
+  </section>

@@ -1,0 +1,147 @@
+.muted {
+    color: var(--muted);
+    margin: 0;
+  }
+  
+  .small {
+    font-size: 12px;
+  }
+  
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin: 8px 0 16px;
+    flex-wrap: wrap;
+  }
+  
+  .banner {
+    width: 100%;
+    max-width: 460px;
+    aspect-ratio: 460 / 215;
+    background: var(--border);
+    border-radius: 12px;
+  }
+  
+  .hero-info {
+    flex: 1;
+    min-width: 240px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .hero-info h1 {
+    margin: 0;
+  }
+  
+  .live {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #2e7d32;
+  }
+  
+  .live-count {
+    font-size: 36px;
+    font-weight: 500;
+  }
+  
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 16px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+  
+  .label {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  
+  .value {
+    font-size: 22px;
+    font-weight: 500;
+  }
+  
+  .columns {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  
+  .panel {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    padding: 16px;
+  }
+  
+  .panel h2 {
+    margin: 0 0 12px;
+    font-size: 18px;
+  }
+  
+  .panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    height: 240px;
+    margin-top: 8px;
+  }
+  
+  .chart span {
+    flex: 1;
+    background: var(--accent);
+    border-radius: 4px 4px 0 0;
+    opacity: 0.8;
+  }
+  
+  .info {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 16px;
+    margin: 0 0 16px;
+  }
+  
+  .info dt {
+    color: var(--muted);
+  }
+  
+  .info dd {
+    margin: 0;
+    text-align: right;
+  }
+  
+  @media (max-width: 800px) {
+    .columns {
+      grid-template-columns: 1fr;
+    }
+  }
